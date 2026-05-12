@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MotoVault — Bike Details</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav id="navbar">
+      <a href="index.html" class="nav-logo">MotoVault</a>
+      <div class="nav-links">
+        <a href="index.html#products" class="nav-link">Bikes</a>
+        <a href="index.html#about"    class="nav-link">About</a>
+        <a href="index.html#footer"   class="nav-link">Contact</a>
+        <a href="index.html#products" class="nav-link nav-cta">Browse Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- PRODUCT DETAIL — filled by renderProductDetail() in task1.js -->
+    <!-- task1.js reads the ?id= parameter from the URL, fetches products.json,
+    finds the matching product, and builds all elements here. -->
+    <div id="product-detail"></div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <span class="footer-brand">MotoVault</span>
+    <div class="footer-links">
+      <a href="mailto:hello@motovault.com">hello@motovault.com</a>
+      <a href="#">Instagram</a>
+      <a href="#">YouTube</a>
+    </div>
+    <span>© 2025 MotoVault. All rights reserved.</span>
+  </footer>
+
+  <script src="task1.js"></script>
+</body>
+</html>

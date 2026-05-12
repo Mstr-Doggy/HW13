@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Yamaha MT-07",
+    "price": 7999,
+    "category": "Naked",
+    "engine": "689cc",
+    "power": "73 hp",
+    "description": "The MT-07 is the perfect blend of performance and everyday usability. Twin-cylinder torque monster built for the streets.",
+    "imageUrl": "https://placehold.co/600x400/1a1a2e/c792ea?text=Yamaha+MT-07"
+  },
+  {
+    "id": 2,
+    "title": "Honda CBR 600RR",
+    "price": 11499,
+    "category": "Sport",
+    "engine": "599cc",
+    "power": "118 hp",
+    "description": "A track-bred supersport machine with razor-sharp handling and a high-revving inline-four engine. Born to dominate circuits.",
+    "imageUrl": "https://placehold.co/600x400/1a1a2e/c792ea?text=Honda+CBR+600RR"
+  },
+  {
+    "id": 3,
+    "title": "Kawasaki Z900",
+    "price": 9299,
+    "category": "Naked",
+    "engine": "948cc",
+    "power": "125 hp",
+    "description": "Aggressive styling meets raw power. The Z900 packs a punchy inline-four into a lightweight chassis for pure street dominance.",
+    "imageUrl": "https://placehold.co/600x400/1a1a2e/c792ea?text=Kawasaki+Z900"
+  },
+  {
+    "id": 4,
+    "title": "Ducati Monster 937",
+    "price": 13995,
+    "category": "Naked",
+    "engine": "937cc",
+    "power": "111 hp",
+    "description": "Italian passion in every detail. The Monster 937 is a timeless icon reimagined with modern tech and a lightweight Ducati frame.",
+    "imageUrl": "https://placehold.co/600x400/1a1a2e/c792ea?text=Ducati+Monster+937"
+  },
+  {
+    "id": 5,
+    "title": "BMW R 1250 GS",
+    "price": 17900,
+    "category": "Adventure",
+    "engine": "1254cc",
+    "power": "136 hp",
+    "description": "The undisputed king of adventure touring. Conquer any terrain with BMW's legendary boxer engine and advanced electronics package.",
+    "imageUrl": "https://placehold.co/600x400/1a1a2e/c792ea?text=BMW+R1250+GS"
+  },
+  {
+    "id": 6,
+    "title": "Triumph Street Triple RS",
+    "price": 12200,
+    "category": "Naked",
+    "engine": "765cc",
+    "power": "123 hp",
+    "description": "British engineering at its finest. The Street Triple RS is a precision instrument — lightweight, powerful, and endlessly rewarding to ride.",
+    "imageUrl": "https://placehold.co/600x400/1a1a2e/c792ea?text=Triumph+Street+Triple"
+  }
+]

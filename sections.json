@@ -1,0 +1,22 @@
+{
+  "headerText": "Find Your Perfect Ride",
+  "headerSubtext": "Premium motorcycles from the world's top brands. Built for the road, the track, and everything in between.",
+  "bannerImage": "https://placehold.co/1400x500/1a1a2e/c792ea?text=MotoVault+—+Ride+Your+Way",
+  "infoSections": [
+    {
+      "title": "Our Story",
+      "icon": "🏍️",
+      "content": "Founded in 2010, MotoVault has grown from a small garage operation into one of the most trusted motorcycle dealerships in the country. We live and breathe motorcycles — every bike on our floor has been personally inspected and road-tested by our team."
+    },
+    {
+      "title": "Why Choose Us",
+      "icon": "🏆",
+      "content": "We offer transparent pricing, in-house financing, and a dedicated service department staffed by certified technicians. No hidden fees, no pressure — just honest advice from riders who genuinely love what they do."
+    },
+    {
+      "title": "Worldwide Shipping",
+      "icon": "🌍",
+      "content": "We ship to over 40 countries. Every motorcycle is professionally crated and fully insured during transit. Our logistics team handles all export documentation so you can focus on the ride ahead."
+    }
+  ]
+}
